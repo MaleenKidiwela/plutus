@@ -18367,5 +18367,83 @@
   "notional": 143.49,
   "rationale": "rebalance: toward equal weight",
   "source": "finnhub"
+ },
+ {
+  "ts": "2026-12-23T14:36:54Z",
+  "bot": "momentum",
+  "action": "sell",
+  "symbol": "AMD",
+  "qty": 0.288261,
+  "price": 473.72,
+  "exec_price": 473.4831,
+  "fee": 0.0682,
+  "notional": 136.49,
+  "rationale": "rebalance: exited target set",
+  "source": "finnhub"
+ },
+ {
+  "ts": "2026-12-23T14:36:54Z",
+  "bot": "momentum",
+  "action": "buy",
+  "symbol": "GOOGL",
+  "qty": 0.477665,
+  "price": 288.51,
+  "exec_price": 288.6543,
+  "fee": 0.0689,
+  "notional": 137.88,
+  "rationale": "rebalance: toward equal weight",
+  "source": "finnhub"
+ },
+ {
+  "ts": "2026-12-23T14:36:54Z",
+  "bot": "random",
+  "action": "sell",
+  "symbol": "NFLX",
+  "qty": 2.242312,
+  "price": 63.67,
+  "exec_price": 63.6382,
+  "fee": 0.0713,
+  "notional": 142.7,
+  "rationale": "rebalance: exited target set",
+  "source": "finnhub"
+ },
+ {
+  "ts": "2026-12-23T14:36:54Z",
+  "bot": "random",
+  "action": "sell",
+  "symbol": "COP",
+  "qty": 1.068372,
+  "price": 135.02,
+  "exec_price": 134.9525,
+  "fee": 0.0721,
+  "notional": 144.18,
+  "rationale": "rebalance: exited target set",
+  "source": "finnhub"
+ },
+ {
+  "ts": "2026-12-23T14:36:54Z",
+  "bot": "random",
+  "action": "buy",
+  "symbol": "QQQ",
+  "qty": 0.214263,
+  "price": 669.17,
+  "exec_price": 669.5046,
+  "fee": 0.0717,
+  "notional": 143.45,
+  "rationale": "rebalance: toward equal weight",
+  "source": "finnhub"
+ },
+ {
+  "ts": "2026-12-23T14:36:54Z",
+  "bot": "random",
+  "action": "buy",
+  "symbol": "TSLA",
+  "qty": 0.370305,
+  "price": 387.19,
+  "exec_price": 387.3836,
+  "fee": 0.0717,
+  "notional": 143.45,
+  "rationale": "rebalance: toward equal weight",
+  "source": "finnhub"
  }
 ]
